@@ -9,7 +9,6 @@
 
 - 💬 Preguntame lo que necesites **Springboot, base de datos, JWT, Java, Python**
 
-- 📫 Cómo contactarme **piaqasalas@gmail.com**
 
 - ⚡ Fun fact **comencé a programar para aprender a hackear juegos como clubpenguin cuando tenia 12 años**
 
