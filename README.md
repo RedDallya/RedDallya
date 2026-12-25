@@ -1,25 +1,120 @@
-<h1 align="center">Hola 👋, Soy MP</h1>
-<h3 align="center">Apasionada desarrolladora fullstack de Argentina, dedicada a crear soluciones innovadoras con código limpio y eficiente</h3>
-<meta name="facebook-domain-verification" content="v85ejyxxnppo9338dba2egta16wzw0" />
-- 🔭 Actualmente estoy trabajando en proyectos personales **website for a music production company**
+<!-- REDDALLYA / LIVING SOURCE — original procedural artwork. See tools/render.py. -->
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/living-source.png">
+  <img src="assets/living-source.gif" width="100%" alt="Reddallya — María Pía Navarro Salas. Curiosity, compiled. Software development, QA, cybersecurity and applied AI. Animated phyllotactic graph inspired by a dahlia.">
+</picture>
 
-- 🌱 Actualmente estoy aprendiendo **Tecnicatura en Desarrollo,Analisis en programacio**
+**[Portfolio](https://reddallya.github.io/portfolioWeb/)** · **[Y Digital Group LATAM](https://ydigitalgrouplatam.netlify.app)** · [LinkedIn](https://www.linkedin.com/in/maria-navarro-230964419/) · [Email](mailto:piaqasalas@gmail.com) · [Repositories](https://github.com/RedDallya?tab=repositories)
 
-- 👨‍💻 Todos mis proyectos se encuentran disponibles en [https://github.com/RedDallya?tab=repositories](https://github.com/RedDallya?tab=repositories)
+# Curiosity, compiled.
 
-- 💬 Preguntame lo que necesites **Springboot, base de datos, JWT, Java, Python**
+I started programming at twelve because I wanted to understand how games worked beneath the surface. That curiosity never left. Today, I'm **María Pía Navarro Salas (Reddallya)**, a full-stack developer, manual QA practitioner and founder of Y Digital Group LATAM, based in Argentina.
 
+I build software, investigate how systems fail and automate the work that doesn't need to be manual. My background combines web development, business systems and quality assurance; my ongoing studies in systems analysis and cybersecurity are expanding the way I design, test and protect technology.
 
-- ⚡ Fun fact **comencé a programar para aprender a hackear juegos como clubpenguin cuando tenia 12 años**
+I want to understand the entire system: the interface people see, the services and databases behind it, the boundaries that protect it, and the evidence that proves it works.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/maria pia navarro salas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="maria pia navarro salas" height="30" width="40" /></a>
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/engineering-loop.png">
+  <img src="assets/engineering-loop.gif" width="100%" alt="The engineering loop: build architecture, verify with QA, protect through security, evolve through automation.">
+</picture>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+## 01 / Build — software as a system
 
-<h3 align="left">Support:</h3>
-<p><a href="https://mpago.li/2h3hmFR"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="RedDallya07" /></a></p><br><br>
+My work spans web applications, CRM systems, REST APIs, integrations, and digital products. At **GAC Gestión Activa / Socialbuey**, I worked on CRM development and bug reporting. Through **Y Digital Group LATAM**, I develop digital solutions that connect software with real business processes.
 
+**Selected work — a living record, not a list of demos.**
+
+| Project | What I am building or solving |
+| :--- | :--- |
+| [Y Digital Group LATAM](https://ydigitalgrouplatam.netlify.app) | Web platforms, integrations, CRM and business automation. Founder and developer. |
+| **Ofixio** · in development | Service marketplace with client, professional and administrative roles; onboarding, geographic coverage and payment integration. |
+| **Trading Wiki** · personal project | Structured financial education platform with Node.js, SQLite, Markdown, assessments and content administration. |
+| **Cybersecurity Academy** · in development | A structured learning environment with academic progression, source-based knowledge retrieval and plans for practical labs. |
+| **Local AI & Automation** · prototype | Self-hosted n8n and Ollama/Qwen, WhatsApp Cloud API and Google Sheets/Drive. Conversational data capture, validation and human handoff. |
+| [TBG Egresados Web](https://github.com/RedDallya/tbg-egresados-web) | Web project for a real business in the graduation apparel sector. |
+| [BYPASS RP](https://github.com/RedDallya/bypassRP) | FiveM server customization and scripting. |
+
+[Explore my public work](https://github.com/RedDallya?tab=repositories) · [Portfolio source](https://github.com/RedDallya/portfolioWeb)
+
+## 02 / Verify — quality is evidence
+
+I approach QA from a developer's perspective: understand the requirement, identify failure conditions, reproduce defects and communicate the evidence clearly enough for another person to act on it.
+
+- **Manual QA:** functional testing, regression testing, test cases, bug reports, reproducibility and defect documentation.
+- **API testing:** Postman, request/response inspection, expected status codes and negative scenarios.
+- **Web diagnostics:** browser DevTools, network requests, UI behavior and data consistency.
+- **Collaboration:** Jira, Trello, Miro and documentation.
+
+I am particularly interested in the intersection of functional testing, secure development and application security: testing not only whether a feature works, but whether it behaves correctly at its boundaries.
+
+## 03 / Protect — cybersecurity
+
+<img src="assets/security-map.png" width="100%" alt="Security learning map: systems, application security, assurance, and defense. Study and authorized labs.">
+
+Cybersecurity is a central part of my ongoing technical formation, not an isolated interest. I am building a cybersecurity learning platform while studying how software, networks, operating systems and trust boundaries interact.
+
+| Area | Current learning and investigation |
+| :--- | :--- |
+| **Systems & networks** | Linux, operating system concepts, TCP/IP, DNS, HTTP/S, network architecture and permissions. |
+| **Application security (AppSec)** | OWASP Top 10, authentication, authorization, sessions, input validation, access control, web/API security and secure coding. |
+| **Security testing** | Vulnerability analysis, CVEs, threat modeling, risk assessment, ethical penetration-testing methodology and authorized lab environments. |
+| **Defensive security** | Logs, monitoring, SOC fundamentals, incident response, digital forensics and hardening. |
+| **Broader foundations** | Cryptography fundamentals, security standards, governance and risk management, and introductory reverse engineering. |
+
+### Learning in public
+
+I maintain and explore cybersecurity roadmaps and learning repositories as part of my academic and self-directed study. These are **learning resources, not claims of original authorship or professional certification**.
+
+[Cybersecurity Mastery Roadmap](https://github.com/RedDallya/Cybersecurity-Mastery-Roadmap) · [AppSec learning guide](https://github.com/RedDallya/appsec-learning-guide) · [Penetration testing roadmap](https://github.com/RedDallya/penetration-testing-roadmap) · [All repositories](https://github.com/RedDallya?tab=repositories)
+
+**Research principle:** test only systems I own or am explicitly authorized to assess; treat findings, credentials and personal data responsibly.
+
+## 04 / Evolve — automation & applied AI
+
+I design workflows that connect people, software and data without losing oversight. My recent experiments use **n8n, local language models, WhatsApp Cloud API, Google Sheets and Drive** to interpret messages, collect structured information and maintain a commercial record.
+
+I am particularly interested in local-first AI, structured model outputs, validation, retrieval-augmented generation (RAG), human-in-the-loop workflows and cost-conscious infrastructure.
+
+The goal is not to automate everything. It is to make repeated work reliable, observable and maintainable.
+
+## My technical vocabulary
+
+This is a map of my tools and ongoing study, not a proficiency scoreboard.
+
+| Domain | Tools and knowledge |
+| :--- | :--- |
+| Web & backend | JavaScript, HTML, CSS, Node.js, Express, PHP, REST APIs, integrations |
+| Data | SQL, MySQL, SQLite, phpMyAdmin |
+| QA & debugging | Postman, Jira, Trello, browser DevTools, manual testing and defect reporting |
+| Automation & AI | n8n, Make, Ollama, Qwen, WhatsApp Cloud API, Google Sheets, Drive |
+| Infrastructure | Git, GitHub, Linux, Bash, Docker, Netlify, Railway |
+| Continuing development | Python, Java, Spring Boot, JWT, AWS, API architecture, cybersecurity and computer science |
+| Product & collaboration | Requirements analysis, documentation, business process design, Miro |
+
+<details>
+<summary><b>Additional tools and technologies from my earlier learning history</b></summary>
+
+My previous profile included C++, TypeScript, React, Angular, Vue, Bootstrap, Sass, NestJS, GraphQL, PostgreSQL, MariaDB, MongoDB, SQL Server, Oracle, Firebase, Google Cloud, Jenkins, Kafka, Selenium, Cypress, Android, Flutter, Ruby, Figma, Unity and Unreal Engine. This list records exposure and exploration; it does not imply professional mastery of every technology.
+
+</details>
+
+## Education / a work in progress
+
+I am pursuing studies in programming and systems analysis, complemented by training in QA testing, Argentina Programa 4.0, Python development through Buenos Aires Aprende, Coderhouse and independent study. My current direction combines software engineering, cybersecurity, applied AI and stronger backend foundations.
+
+**Languages:** Spanish (native) · English (C1, self-assessed).
+
+## Let's build something that matters.
+
+I'm interested in software development, manual QA, secure software engineering, cybersecurity learning collaborations and practical automation projects.
+
+**En español:** Soy desarrolladora full stack, QA manual y fundadora de Y Digital Group LATAM. Desarrollo aplicaciones e integraciones y profundizo mi formación en análisis de sistemas, ciberseguridad e inteligencia artificial aplicada. Me interesa construir sistemas útiles, verificables y seguros.
+
+[Portfolio](https://reddallya.github.io/portfolioWeb/) · [Y Digital Group LATAM](https://ydigitalgrouplatam.netlify.app) · [LinkedIn](https://www.linkedin.com/in/maria-navarro-230964419/) · [piaqasalas@gmail.com](mailto:piaqasalas@gmail.com)
+
+[GitHub](https://github.com/RedDallya) · [Support my work](https://mpago.li/2h3hmFR)
+
+---
+
+<sub>REDDALLYA / LIVING SOURCE — Original procedural artwork. Built from a golden-angle graph, not a stock banner. Curiosity is a continuous process.</sub>
