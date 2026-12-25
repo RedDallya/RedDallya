@@ -113,7 +113,7 @@ I'm interested in software development, manual QA, secure software engineering, 
 
 [Portfolio](https://reddallya.github.io/portfolioWeb/) · [Y Digital Group LATAM](https://ydigitalgrouplatam.netlify.app) · [LinkedIn](https://www.linkedin.com/in/maria-navarro-230964419/) · [piaqasalas@gmail.com](mailto:piaqasalas@gmail.com)
 
-[GitHub](https://github.com/RedDallya) · [Support my work](https://mpago.li/2h3hmFR)
+[GitHub](https://github.com/RedDallya) 
 
 ---
 
